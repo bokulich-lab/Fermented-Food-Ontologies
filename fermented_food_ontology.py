@@ -49,7 +49,8 @@ legumes_seeds = {
     "seeds": ["acacia seed", "alfalfa seed","amaranth seed", "anise seed", "cardamom", "charoli seed", "chia seed", "chickpea", "cocoa bean", "cumin seed", "dill seed",
               "egusi seed", "fenugreek seed", "flaxseed", "fruit seed", "indian mustard seed", "lotus seed", "melon seed", "mustard seed", "okra seed", "rapeseed",
               "river tamarind seed", "sunflower seed", "juniper berry", "vanilla bean", "vetch seed", "white fonio seed", "locust bean", "lentil", "quinoa seed",
-              "sesame seed", "buckwheat seed", "roselle seed", "watermelon seed", "cotton seed", "african baobab seed", "kapok seed"],
+              "sesame seed", "buckwheat seed", "roselle seed", "watermelon seed", "cotton seed", "african baobab seed", "kapok seed","araucaria araucana seed"
+],
     "spice_seeds":["caraway seeds", "cumin", "fennel seed"]
 }
 
@@ -87,7 +88,8 @@ non_fruit_carbohydrates = {
 }
 
 herbs_spices = {
-    "aromatic herbs": ["coriander", "dill", "bay leaves", "hops"],
+    "aromatic herbs": ["coriander", "dill", "bay leaves", "hops","otholobium glandulosum leaf"
+ ],
 }
 
 
