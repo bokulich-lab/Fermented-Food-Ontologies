@@ -36,7 +36,7 @@ fruits = {
     "capsule fruit": ["coccarium capsule fruit", "loculicidal capsule fruit", "poricidal capsule fruit", "septicidal capsule fruit"],
     "drupe fruit": ["acerola", "almond", "apricot", "coffee bean", "arabica coffee bean", "bayberry", "black walnut", "cherry", "date", "hickory nut",
                     "italian prune plum", "jubebe fruit", "longan", "lychee", "mango", "nectarine", "olive", "peach", "pecan", "pili nut", "pistachio nut", "plum",
-                    "prune", "rambutan", "sour cherry", "sumac fruit", "sweet cherry", "walnut", "yellow plum", "coconut"],
+                    "prune", "rambutan", "sour cherry", "sumac fruit", "sweet cherry", "walnut", "yellow plum", "coconut", "marula fruit"],
     "fruit multiple": ["breadfruit", "fig", "jackfruit", "mulberry", "pineapple", "durian"],
     "citrus fruit": ["orange", "lemon", "yuzu"]
 }
