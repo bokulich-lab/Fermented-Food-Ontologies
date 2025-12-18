@@ -76,7 +76,7 @@ vegetables = {
     "leafy vegetable": ["taro leaves", "mustard leaves", "gesho leaves", "rhododendron leaves", "leafless mistletoe leaves", "magane-saag leaves", "camellia leaves",
                         "potherb mustard", "cassia leaves", "jasmine leaves", "lemon grass leaves", "grape leaf", "chamomile leaf", "pawpaw leaf", "sodom apple leaf"],
     "stem or spear vegetable" : ["bamboo plant", "bamboo stem", "sugarcane plant", "buli palm stem"],
-    "sap": ["coconut palm sap", "date palm sap", "agave sap", "raffia palm sap"],
+    "sap": ["coconut palm sap", "date palm sap", "agave sap", "raffia palm sap", "birch sap"],
     "flower": ["artichoke flower", "clove"],
     "petal": ["rose petals"],
     "mushroom": ["shiitake mushroom", "bearded tooth mushroom", "maitake mushroom"]
